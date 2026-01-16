@@ -1,0 +1,21 @@
+{
+  "name": "treasure",
+  "version": "0.1.0.0",
+  "description": "Treasure's Demonstration Library",
+  "homepage": "https://github.com/jme2041/treasure",
+  "license": "MIT",
+  "dependencies": [
+    {
+      "name": "vcpkg-cmake",
+      "host": true
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "host": true
+    },
+    {
+      "name": "wil",
+      "version>=": "1.0.250325.1"
+    }
+  ]
+}

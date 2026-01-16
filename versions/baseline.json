@@ -3,6 +3,10 @@
     "maggie": {
       "baseline": "0.1.0.0",
       "port-version": 0
+    },
+    "treasure": {
+      "baseline": "0.1.0.0",
+      "port-version": 0
     }
   }
 }
